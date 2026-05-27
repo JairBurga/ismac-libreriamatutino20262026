@@ -1,5 +1,7 @@
 package com.distribuida;
 
+import com.distribuida.model.Autor;
+import com.distribuida.model.Categoria;
 import com.distribuida.model.Cliente;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -19,6 +21,17 @@ public class LibreriaApplication {
 				"1725343006",
 				"jairb@gmail.com");
 
+		Categoria categoria = new Categoria(1,
+				"Ficción",
+				"Libros de literatura y narrativas de ficción");
+
+
+		Autor autor = new Autor(1,
+				"Gabriel", "García Márquez",
+				"Colombia",
+				"Aracataca",
+				"0999999999",
+				"gabito@email.com");
 
 	}
 
