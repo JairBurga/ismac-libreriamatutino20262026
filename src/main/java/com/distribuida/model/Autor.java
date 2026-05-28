@@ -13,15 +13,15 @@ public class Autor {
     private int idAutor;
     @Column(name = "nombre")
     private String nombre;
-    @Column(name = "nombre")
+    @Column(name = "apellido")
     private String apellido;
-    @Column(name = "nombre")
+    @Column(name = "pais")
     private String pais;
-    @Column(name = "nombre")
+    @Column(name = "direccion")
     private String direccion;
-    @Column(name = "nombre")
+    @Column(name = "telefono")
     private String telefono;
-    @Column(name = "nombre")
+    @Column(name = "correo")
     private String correo;
 
     //constructor vacio
