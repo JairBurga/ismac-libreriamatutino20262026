@@ -1,14 +1,27 @@
 package com.distribuida.model;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "autor")
 public class Autor {
 
     //atributos
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id_autor")
     private int idAutor;
+    @Column(name = "nombre")
     private String nombre;
+    @Column(name = "nombre")
     private String apellido;
+    @Column(name = "nombre")
     private String pais;
+    @Column(name = "nombre")
     private String direccion;
+    @Column(name = "nombre")
     private String telefono;
+    @Column(name = "nombre")
     private String correo;
 
     //constructor vacio

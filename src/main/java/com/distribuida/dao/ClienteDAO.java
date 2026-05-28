@@ -6,5 +6,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface ClienteDAO extends JpaRepository<Cliente, Integer> {
 
     Cliente findByCedula(String cedula);
-    //comentarios para la jaus en git
+    //comentarios para la casa en git
 }

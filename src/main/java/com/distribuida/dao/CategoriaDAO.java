@@ -1,5 +1,9 @@
 package com.distribuida.dao;
 
-public interface CategoriaDAO {
+import com.distribuida.model.Categoria;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CategoriaDAO extends JpaRepository<Categoria, Integer> {
     //capa
+    Categoria findByCategoria(String categoria);
 }
