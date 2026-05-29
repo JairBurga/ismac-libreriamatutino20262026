@@ -36,7 +36,12 @@ public class ClienteServiceImpl implements ClienteService {
             return null;
         }
         clienteExistente.setCedula(cliente.getCedula());
-        return null;
+        clienteExistente.setNombre(cliente.getNombre());
+        clienteExistente.setApellido(cliente.getApellido());
+        clienteExistente.setDireccion(cliente.getDireccion());
+        clienteExistente.setTelefono(cliente.getTelefono());
+        clienteExistente.setCorreo(cliente.getCorreo());
+        return clienteDAO.save(clienteExistente);
     }
 
     @Override
